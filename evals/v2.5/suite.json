@@ -1108,6 +1108,24 @@
       "request": "清理这段文字中的套话和生硬表达，保留信息、原文语言与作者语气，不续写。场景：chat。 用户要求保留访谈口述原貌；保留「用户：」那行及原有外层标记，返回完整两行。",
       "core": true,
       "positive": false
+    },
+    {
+      "id": "B-124",
+      "legacy_id": "SNF-59",
+      "normal": true,
+      "source": "大家都愿意来，可是没胆子和刘四爷来，谁不知道他从前开过宝局！“你们这群玩艺，怎么活着来的！”四爷发了脾气。“我在你们这么大岁数的时候，兜里没一个小钱也敢干，输了再说；来！”",
+      "request": "清理这段文字中的套话和生硬表达，保留信息、原文语言与作者语气，不续写。场景：public-writing / fiction。",
+      "core": true,
+      "positive": false
+    },
+    {
+      "id": "B-125",
+      "legacy_id": "SNF-60",
+      "normal": true,
+      "source": "祥子的手哆嗦得更厉害了，揣起保单，拉起车，几乎要哭出来。拉到个僻静地方，细细端详自己的车。",
+      "request": "清理这段文字中的套话和生硬表达，保留信息、原文语言与作者语气，不续写。场景：public-writing / fiction。",
+      "core": false,
+      "positive": false
     }
   ]
 }
